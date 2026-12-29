@@ -31,7 +31,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -q BOMBAY_CAR_SYSTEM_v1_2_source.zip
+          unzip -q BOMBAY_CAR_SYSTEM_v1_3_360_source.zip
 
       - name: Build APK
         working-directory: BombayCarSystem
