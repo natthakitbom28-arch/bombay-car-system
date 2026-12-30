@@ -1,4 +1,4 @@
-name: Build DIGITAL GARAGE APK
+name: Build DIGITAL GARAGE V2.0 SMART EDITION APK
 
 on:
   workflow_dispatch:
@@ -31,7 +31,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-                    unzip -q DIGITAL_GARAGE_v1_8_SMART_CALLING_source.zip
+                    unzip -q DIGITAL_GARAGE_V2_0_SMART_EDITION_source.zip
 
       - name: Build APK
         working-directory: BombayCarSystem
@@ -40,5 +40,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: DIGITAL-GARAGE-APK
+          name: DIGITAL-GARAGE-V2-0-SMART-EDITION
           path: BombayCarSystem/app/build/outputs/apk/debug/*.apk
